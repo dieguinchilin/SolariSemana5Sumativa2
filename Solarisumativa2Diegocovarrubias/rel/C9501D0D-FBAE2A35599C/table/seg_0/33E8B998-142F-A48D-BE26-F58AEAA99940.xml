@@ -1,0 +1,87 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="33E8B998-142F-A48D-BE26-F58AEAA99940" name="PROVEEDOR_EMPRESA">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>0A2E0C85-9808-2B4E-A8AB-22A6C14CDDF0</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_proveedor" id="805122D1-5D4B-9E91-BEF4-68A2890DE201">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>418E393F-CF3A-990C-60D7-0C14D87095E5</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="AF1006AA-2E42-BD1C-A805-920A2684C863" referredColumn="D261CA61-E79F-7EBA-843C-F5D231F504C7"/>
+</associations>
+</Column>
+<Column name="id_proveedor1" id="5BBD3841-379E-88F8-7DC7-E521665D6239">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>DD1687EE-F47F-A8DD-7D40-77D8D87E7446</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,9,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="razon_social" id="1C6C2535-C176-39AD-C244-EB831AD54074">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>3E003362-0966-01A5-A1A6-ADAD7D848EDB</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="9852ADE6-D88F-ECA7-14B0-D179DDF2E9F0" name="PROVEEDOR_EMPRESA_PK">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>D9D4A5F7-367E-19CA-F4FF-AC27422A8CC1</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="805122D1-5D4B-9E91-BEF4-68A2890DE201"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5BE21335-1027-7174-914A-3781B860455F" name="PROVEEDOR_EMPRESA_PKv1">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>BE6C760A-76A5-9802-EF6A-E230B8090896</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5BBD3841-379E-88F8-7DC7-E521665D6239"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="ED5A21B3-31B0-5AA6-526F-4E68ECB16207" name="PROVEEDOR_EMPRESA_PROVEEDOR_FK">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>69996299-51DA-44F4-7B67-D9EBB0C4876C</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="805122D1-5D4B-9E91-BEF4-68A2890DE201"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

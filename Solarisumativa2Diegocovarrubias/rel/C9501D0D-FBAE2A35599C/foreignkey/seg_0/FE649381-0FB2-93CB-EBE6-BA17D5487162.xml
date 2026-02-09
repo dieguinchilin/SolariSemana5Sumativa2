@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="FE649381-0FB2-93CB-EBE6-BA17D5487162" containerWithKeyObject="2C55F9BC-73F2-9F56-4346-C0750F970D53" localFKIndex="BAB92AD3-FC59-8905-16DC-AC3948B522E7" name="DETALLE_BOLETA_BOLETA_FK">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>C82EF249-EAE3-7869-9ACC-E6469D86109D</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<referredTableLongName>BOLETA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>0531A973-BA36-AB2E-B022-9DDF87010001</referredTableID>
+<keyObject>FFECC2DB-7930-D87B-90B6-8FE6E77C61EE</keyObject>
+<referredKeyID>FFECC2DB-7930-D87B-90B6-8FE6E77C61EE</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_boleta,CLIENTE_id_cliente,SUCURSAL_id_sucursal</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

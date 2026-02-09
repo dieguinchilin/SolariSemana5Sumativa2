@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="2C2D787F-ED0F-93D9-E061-A2D691745829" containerWithKeyObject="44032353-69D8-2890-327F-25CFC22A6939" localFKIndex="3EC29D84-5CBD-34A5-996C-F27E2CB01B39" name="PROVEEDOR_PERSONA_PROVEEDOR_FK">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>916193C3-ADF9-7EEE-EE9C-2523755E600E</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<referredTableLongName>PROVEEDOR</referredTableLongName>
+<arc>87F48D3A-3269-136D-32F4-8800459414B3</arc>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>4EB9DE4B-66DE-3986-053C-21BBB24F2407</referredTableID>
+<keyObject>9D2842DD-1133-5CA5-76CE-E0D29FB15E23</keyObject>
+<referredKeyID>9D2842DD-1133-5CA5-76CE-E0D29FB15E23</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_proveedor</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

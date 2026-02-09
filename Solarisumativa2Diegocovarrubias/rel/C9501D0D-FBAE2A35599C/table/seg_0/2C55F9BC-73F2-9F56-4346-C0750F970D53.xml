@@ -1,0 +1,221 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2C55F9BC-73F2-9F56-4346-C0750F970D53" name="DETALLE_BOLETA">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>8C2BBA03-C1BD-CEA0-A365-626728BAA2B2</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_boleta" id="C330D05B-E85D-6558-0AE5-F288C73C4B55">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>17B7572D-7E92-18A8-20AE-6D70848A9976</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,9,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nro_linea" id="ADEB0819-F568-3DE4-BA23-8FB00A0D1478">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>FB4CBFC9-C2EB-A003-7E11-42A54D63A752</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,5,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_sucursal" id="650496F3-5669-2ED4-1095-AD7402A3799A">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>32E8C321-82D8-9ECE-11E9-053E68AFD840</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,9,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_producto" id="C32D87F2-DD1F-491F-0326-779F81D0A3DB">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>E4C180E6-752B-FA69-6AE1-71E3D5154A65</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,9,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cantidad_producto" id="AE1447AB-0375-D311-3696-4167A5C03CF7">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>3D59FA27-DD1C-E529-6522-9D1AA6BC2CE1</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="precio_unitario" id="9F623A34-AA86-F8E5-264C-DFA915853937">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>E7FAD69B-2599-D293-97A3-A4161835D86A</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>13</dataTypePrecision>
+<ownDataTypeParameters>,13,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="subtotal" id="1290822A-A23E-FDC9-E46A-33C4EE109512">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>374EC469-C921-DF0A-56B6-945215D091AC</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>13</dataTypePrecision>
+<ownDataTypeParameters>,13,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="BOLETA_id_boleta" id="672AD947-49C0-5534-7838-44AEBAE97B23">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>CACA30A3-D4C1-D35C-4044-3E83BBBE5D53</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="FE649381-0FB2-93CB-EBE6-BA17D5487162" referredColumn="074D2345-FEAB-3D56-64E3-C037C1607F8E"/>
+</associations>
+</Column>
+<Column name="BOLETA_id_cliente1" id="490E4573-5192-2120-DF49-8BF0858BA1E5">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>3EDCD75B-DED9-FBA6-4EDB-CB8244223DB6</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="FE649381-0FB2-93CB-EBE6-BA17D5487162" referredColumn="C26039BD-9CE2-1EAB-D020-FD6794268A9C"/>
+</associations>
+</Column>
+<Column name="BOLETA_id_sucursal1" id="2BD0F231-9DBE-FDC0-043F-D4F713F1BC56">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>88DA70DF-C38F-98F5-5235-71E2FC73C488</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="FE649381-0FB2-93CB-EBE6-BA17D5487162" referredColumn="863C8BE7-237E-B75D-9BBD-1BFF0348B822"/>
+</associations>
+</Column>
+<Column name="SUCURSAL_PRODUCTO_id_sucursal" id="32EEF41D-B97A-42B4-9966-60FB5EB445E1">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>B1D13E67-A4BA-1600-6160-79D6D767BAFE</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A5E0341B-191E-45F2-2B57-593158C02280" referredColumn="33FB3981-FF1C-EF24-CFA1-EC7899807F93"/>
+</associations>
+</Column>
+<Column name="SUCURSAL_PRODUCTO_id_producto" id="ED70BD86-2576-70A3-B11C-2203FFCF7CB9">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>3D0306E3-C381-4805-201B-3FC420B473D9</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A5E0341B-191E-45F2-2B57-593158C02280" referredColumn="F3780174-8F75-1B81-388E-5E3CF89CD12F"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C5032443-B12F-42EF-21FB-4203DF72DD16" name="DETALLE_BOLETA_PK">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>9461FA4C-0271-DE68-D3AC-D19BB11EF6F5</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C330D05B-E85D-6558-0AE5-F288C73C4B55"/>
+<colUsage columnID="ADEB0819-F568-3DE4-BA23-8FB00A0D1478"/>
+<colUsage columnID="672AD947-49C0-5534-7838-44AEBAE97B23"/>
+<colUsage columnID="490E4573-5192-2120-DF49-8BF0858BA1E5"/>
+<colUsage columnID="2BD0F231-9DBE-FDC0-043F-D4F713F1BC56"/>
+<colUsage columnID="32EEF41D-B97A-42B4-9966-60FB5EB445E1"/>
+<colUsage columnID="ED70BD86-2576-70A3-B11C-2203FFCF7CB9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BAB92AD3-FC59-8905-16DC-AC3948B522E7" name="DETALLE_BOLETA_BOLETA_FK">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>C82EF249-EAE3-7869-9ACC-E6469D86109D</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="672AD947-49C0-5534-7838-44AEBAE97B23"/>
+<colUsage columnID="490E4573-5192-2120-DF49-8BF0858BA1E5"/>
+<colUsage columnID="2BD0F231-9DBE-FDC0-043F-D4F713F1BC56"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C61E702C-AB44-1743-525A-3A88B9FABE91" name="DETALLE_BOLETA_SUCURSAL_PRODUCTO_FK">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>29BA89E5-ED08-3376-1D52-EDA261AA83B9</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="32EEF41D-B97A-42B4-9966-60FB5EB445E1"/>
+<colUsage columnID="ED70BD86-2576-70A3-B11C-2203FFCF7CB9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

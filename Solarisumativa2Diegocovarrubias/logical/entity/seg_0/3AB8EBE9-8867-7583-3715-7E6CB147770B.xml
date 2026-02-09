@@ -1,0 +1,111 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="3AB8EBE9-8867-7583-3715-7E6CB147770B" name="PROVEEDOR">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-08 01:47:01 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<engineerTo>
+<item key="C9501D0D-579E-96F9-BCBF-FBAE2A35599C" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_proveedor" id="418E393F-CF3A-990C-60D7-0C14D87095E5">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-08 01:47:13 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<engineerTo>
+<item key="C9501D0D-579E-96F9-BCBF-FBAE2A35599C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,9,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo_proveedor" id="CF664A57-FE1D-C5F1-8504-978F69AD4078">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-08 01:47:56 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<engineerTo>
+<item key="C9501D0D-579E-96F9-BCBF-FBAE2A35599C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rut_proveedor" id="C5F626ED-E576-FD51-AFA5-D9C8B42749F9">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-08 01:48:54 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<engineerTo>
+<item key="C9501D0D-579E-96F9-BCBF-FBAE2A35599C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>9</dataTypeSize>
+<ownDataTypeParameters>9,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="telefono" id="549F62C9-B54A-498A-CC7C-D697D2A6EA19">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-08 01:49:39 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<engineerTo>
+<item key="C9501D0D-579E-96F9-BCBF-FBAE2A35599C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>12</dataTypePrecision>
+<ownDataTypeParameters>,12,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="correo" id="7A94DDCF-421C-5EA6-779A-57F822451E9E">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-08 01:50:39 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<engineerTo>
+<item key="C9501D0D-579E-96F9-BCBF-FBAE2A35599C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60</dataTypeSize>
+<ownDataTypeParameters>60,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="direccion" id="3572DE09-2A84-14DB-10F5-8D3CC9A573A0">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-08 01:51:34 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<engineerTo>
+<item key="C9501D0D-579E-96F9-BCBF-FBAE2A35599C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>80</dataTypeSize>
+<ownDataTypeParameters>80,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="D9D4A5F7-367E-19CA-F4FF-AC27422A8CC1" name="PROVEEDOR PK">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-08 01:47:48 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<engineerTo>
+<item key="C9501D0D-579E-96F9-BCBF-FBAE2A35599C" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>418E393F-CF3A-990C-60D7-0C14D87095E5</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="BOLETA-DETALLE_BOLETA" directorySegmentName="seg_0" id="C82EF249-EAE3-7869-9ACC-E6469D86109D">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-08 02:35:32 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<engineerTo>
+<item key="C9501D0D-579E-96F9-BCBF-FBAE2A35599C" value="true"/>
+</engineerTo>
+<sourcePk>ADDBE8F1-6A4E-C7F9-1335-9DD49CA19A8F</sourcePk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>042AFDBB-BFA4-2712-20A4-ABD95CFA9D07</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>8C2BBA03-C1BD-CEA0-A365-626728BAA2B2</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

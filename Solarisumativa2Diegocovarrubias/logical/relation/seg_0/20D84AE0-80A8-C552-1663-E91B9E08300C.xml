@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="COMUNA-SUCURSAL" directorySegmentName="seg_0" id="20D84AE0-80A8-C552-1663-E91B9E08300C">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-08 02:16:50 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<engineerTo>
+<item key="C9501D0D-579E-96F9-BCBF-FBAE2A35599C" value="true"/>
+</engineerTo>
+<sourcePk>00F073AA-2124-18D8-A642-6533C1E644DE</sourcePk>
+<targetPk>D2666CAE-8C5F-84CB-9CE1-085C2B515B87</targetPk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>E627E79B-8062-9DC8-8CC8-37FCA6E669A2</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>2E228D5E-2AE1-B7CE-D95C-173B0754870B</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

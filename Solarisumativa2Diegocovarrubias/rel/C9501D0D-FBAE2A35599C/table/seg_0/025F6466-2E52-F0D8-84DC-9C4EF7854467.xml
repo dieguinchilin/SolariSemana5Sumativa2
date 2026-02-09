@@ -1,0 +1,145 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="025F6466-2E52-F0D8-84DC-9C4EF7854467" name="PROVEEDOR-PRODUCTO">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="PRODUCTO_id_producto" id="BFA60EC1-B59C-CD3A-28BA-EF7E3F359CE2">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7CCCCD2E-62FD-F2E7-C016-6EE357DAD01A" referredColumn="E738FDB9-FC0C-CC63-9963-5AC22FBE4A67"/>
+</associations>
+</Column>
+<Column name="PRODUCTO_MODELO_PRODUCTO_id_modelo" id="2217C472-E415-59F7-38B1-BE165FDCF59A">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7CCCCD2E-62FD-F2E7-C016-6EE357DAD01A" referredColumn="2A720E7C-58E0-7C2D-2904-978302EBDCD6"/>
+</associations>
+</Column>
+<Column name="PRODUCTO_MODELO_PRODUCTO_id_marca" id="10636C7B-A80A-6898-9E65-D42910741B4B">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7CCCCD2E-62FD-F2E7-C016-6EE357DAD01A" referredColumn="2FA16C8A-2F83-EBAF-9261-239A3663E644"/>
+</associations>
+</Column>
+<Column name="PRODUCTO_MODELO_PRODUCTO_MARCA_id_marca" id="6EC5024E-4D67-DEEE-1FED-FDBB3F2B91D1">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7CCCCD2E-62FD-F2E7-C016-6EE357DAD01A" referredColumn="1667B381-96B4-2464-BB36-B3E38FD9636F"/>
+</associations>
+</Column>
+<Column name="PRODUCTO_CATEGORIA_id_categoria" id="9B73E683-8DA5-14C5-1CD8-825009E343D6">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7CCCCD2E-62FD-F2E7-C016-6EE357DAD01A" referredColumn="6651A853-8442-693F-38DC-74A2F6AA50D7"/>
+</associations>
+</Column>
+<Column name="PROVEEDOR_id_proveedor" id="4E2B0562-6201-E0C1-9E75-FA0F7D36AB48">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="75463F12-6B01-CE9A-A678-66476722C5F3" referredColumn="D261CA61-E79F-7EBA-843C-F5D231F504C7"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3A34C57B-CF10-0D57-89E8-0FC68245EBEF" name="PROVEEDOR-PRODUCTO_PK">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BFA60EC1-B59C-CD3A-28BA-EF7E3F359CE2"/>
+<colUsage columnID="2217C472-E415-59F7-38B1-BE165FDCF59A"/>
+<colUsage columnID="10636C7B-A80A-6898-9E65-D42910741B4B"/>
+<colUsage columnID="6EC5024E-4D67-DEEE-1FED-FDBB3F2B91D1"/>
+<colUsage columnID="9B73E683-8DA5-14C5-1CD8-825009E343D6"/>
+<colUsage columnID="4E2B0562-6201-E0C1-9E75-FA0F7D36AB48"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4C5E6A9D-5E9C-F5C5-9455-020D1ABF19E3" name="PROVEEDOR-PRODUCTO_PRODUCTO_FK">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>42E08D99-253A-D038-B4EA-7D2C9E50B2A0</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BFA60EC1-B59C-CD3A-28BA-EF7E3F359CE2"/>
+<colUsage columnID="2217C472-E415-59F7-38B1-BE165FDCF59A"/>
+<colUsage columnID="10636C7B-A80A-6898-9E65-D42910741B4B"/>
+<colUsage columnID="6EC5024E-4D67-DEEE-1FED-FDBB3F2B91D1"/>
+<colUsage columnID="9B73E683-8DA5-14C5-1CD8-825009E343D6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="91A08FD2-F4FB-A5A6-1DB9-E1CD9E3CA2DE" name="PROVEEDOR-PRODUCTO_PROVEEDOR_FK">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>42E08D99-253A-D038-B4EA-7D2C9E50B2A0</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4E2B0562-6201-E0C1-9E75-FA0F7D36AB48"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

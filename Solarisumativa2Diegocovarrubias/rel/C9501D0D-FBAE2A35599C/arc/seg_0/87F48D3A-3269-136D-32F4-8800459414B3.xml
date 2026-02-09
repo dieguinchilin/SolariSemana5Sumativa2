@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKArc class="oracle.dbtools.crest.model.design.relational.FKArc" directorySegmentName="seg_0" id="87F48D3A-3269-136D-32F4-8800459414B3" name="FKArc_1">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<mandatory>false</mandatory>
+<reverseArc>true</reverseArc>
+<table>4EB9DE4B-66DE-3986-053C-21BBB24F2407</table>
+<fkeys>
+<fkeyID>AF1006AA-2E42-BD1C-A805-920A2684C863</fkeyID>
+<fkeyID>58463317-B5DF-D1B7-23FB-7FB17F9D7B4F</fkeyID>
+<fkeyID>2C2D787F-ED0F-93D9-E061-A2D691745829</fkeyID>
+</fkeys>
+</FKArc>

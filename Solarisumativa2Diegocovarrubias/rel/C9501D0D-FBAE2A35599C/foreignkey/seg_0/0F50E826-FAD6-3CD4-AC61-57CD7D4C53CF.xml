@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="0F50E826-FAD6-3CD4-AC61-57CD7D4C53CF" containerWithKeyObject="7F3E6E1E-18C4-0DBF-4523-F9CC4844956E" localFKIndex="EE5473B8-DD15-0194-7724-BE91F94895C2" name="SUCURSAL-PRODUCTO_PRODUCTO_FK">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-09 05:00:59 UTC</createdTime>
+<generatorID>015E1638-1A5C-1934-C96C-27FB4D0694D2</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<referredTableLongName>PRODUCTO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>D729CD26-350B-FA2B-5268-1D3E0696E9FB</referredTableID>
+<keyObject>FB9C4917-C9C0-4C4B-196C-7EE4910A6722</keyObject>
+<referredKeyID>FB9C4917-C9C0-4C4B-196C-7EE4910A6722</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_producto,MODELO_PRODUCTO_id_modelo,MODELO_PRODUCTO_id_marca,MODELO_PRODUCTO_MARCA_id_marca,CATEGORIA_id_categoria</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

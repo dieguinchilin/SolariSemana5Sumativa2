@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="SUCURSAL_PRODUCTO-DETALLE_BOLETA" directorySegmentName="seg_0" id="29BA89E5-ED08-3376-1D52-EDA261AA83B9">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-08 02:38:16 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<engineerTo>
+<item key="C9501D0D-579E-96F9-BCBF-FBAE2A35599C" value="true"/>
+</engineerTo>
+<sourcePk>43B61D5F-7D5C-3838-3015-F13ACFB52149</sourcePk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>21949C5C-3117-90C0-B681-E14991107183</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>8C2BBA03-C1BD-CEA0-A365-626728BAA2B2</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

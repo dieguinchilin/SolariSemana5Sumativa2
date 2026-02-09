@@ -1,0 +1,129 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="042AFDBB-BFA4-2712-20A4-ABD95CFA9D07" name="BOLETA">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-08 02:01:14 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<engineerTo>
+<item key="C9501D0D-579E-96F9-BCBF-FBAE2A35599C" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_boleta" id="62526E72-2698-7D83-7A04-0CAC83C7477E">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-08 02:01:24 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<engineerTo>
+<item key="C9501D0D-579E-96F9-BCBF-FBAE2A35599C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,9,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_boleta" id="58E47700-D03E-FE38-E5B8-760056EB8AC8">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-08 02:01:58 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<engineerTo>
+<item key="C9501D0D-579E-96F9-BCBF-FBAE2A35599C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="monto_total" id="953B5F7B-E7F5-F447-E84F-97F71DF66A0D">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-08 02:02:25 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<engineerTo>
+<item key="C9501D0D-579E-96F9-BCBF-FBAE2A35599C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_sucursal" id="E8051068-060C-9285-8E59-0E7645564AC8">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-08 02:02:51 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<engineerTo>
+<item key="C9501D0D-579E-96F9-BCBF-FBAE2A35599C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,9,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_cliente" id="08C3C043-A246-AF75-6829-ED63C7B8AD6B">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-08 02:03:24 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<engineerTo>
+<item key="C9501D0D-579E-96F9-BCBF-FBAE2A35599C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,9,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_cliente1" id="E2DDE34B-DB65-8D74-EF8D-1F34549A4652">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-08 02:33:10 UTC</createdTime>
+<generatorID>2E9B841A-DDF6-EE21-A5F3-A7D2122077BF</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<engineerTo>
+<item key="C9501D0D-579E-96F9-BCBF-FBAE2A35599C" value="true"/>
+</engineerTo>
+<referedAttribute>B40F9D27-CADE-11F5-3CC7-41D242FC770A</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_sucursal1" id="DB5DA851-1980-3F45-71F7-3AB7731A1630">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-08 02:34:24 UTC</createdTime>
+<generatorID>E0F66769-1829-13A6-7B49-BAC19C694615</generatorID>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<engineerTo>
+<item key="C9501D0D-579E-96F9-BCBF-FBAE2A35599C" value="true"/>
+</engineerTo>
+<referedAttribute>76DDD302-0C42-E586-7A52-A1DC01B06969</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="ADDBE8F1-6A4E-C7F9-1335-9DD49CA19A8F" name="BOLETA PK">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-08 02:01:55 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<engineerTo>
+<item key="C9501D0D-579E-96F9-BCBF-FBAE2A35599C" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>62526E72-2698-7D83-7A04-0CAC83C7477E</attributeRef>
+<attributeRef>E2DDE34B-DB65-8D74-EF8D-1F34549A4652</attributeRef>
+<attributeRef>DB5DA851-1980-3F45-71F7-3AB7731A1630</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

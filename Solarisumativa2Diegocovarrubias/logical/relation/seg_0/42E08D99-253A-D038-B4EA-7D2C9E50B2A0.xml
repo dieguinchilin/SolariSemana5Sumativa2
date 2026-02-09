@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="PROVEEDOR-PRODUCTO" directorySegmentName="seg_0" id="42E08D99-253A-D038-B4EA-7D2C9E50B2A0">
+<createdBy>ASUS-PC</createdBy>
+<createdTime>2026-02-08 02:31:28 UTC</createdTime>
+<ownerDesignName>Solarisumativa2Diegocovarrubias</ownerDesignName>
+<engineerTo>
+<item key="C9501D0D-579E-96F9-BCBF-FBAE2A35599C" value="true"/>
+</engineerTo>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>*</sourceCardinality>
+<sourceEntity>A6FD097B-2B52-1B53-3720-03F473B40E67</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>3AB8EBE9-8867-7583-3715-7E6CB147770B</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
